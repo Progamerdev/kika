@@ -1,0 +1,9 @@
+{
+  "name": "Painel Açaí da Kika",
+  "short_name": "Kika",
+  "start_url": "/admin/",
+  "display": "standalone",
+  "background_color": "#faeedb",
+  "theme_color": "#5b1466",
+  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
