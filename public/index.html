@@ -8,15 +8,27 @@
   <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.169.0/build/three.module.js"}}</script>
 </head>
 <body>
-  <h1>Açaí da Kika</h1>
+  <header class="hero">
+    <b>Açaí da Kika</b>
+    <img src="/img/pacoca.jpg" alt="Copo Rei Paçoca">
+    <h1>Rei Paçoca</h1>
+    <p>500ml por R$ 16,00</p>
+    <a href="#pedir">Pedir agora</a><a href="#montar" class="vazado">Montar o meu</a>
+  </header>
+  <section class="vitrine">
+    <figure><img src="/img/morangotella.jpg" alt=""><figcaption><h3>Morangotella</h3>A partir de R$ 14,00</figcaption></figure>
+    <figure><img src="/img/tropical.jpg" alt=""><figcaption><h3>Açaí Tropical</h3>A partir de R$ 14,00</figcaption></figure>
+    <figure><img src="/img/banana.jpg" alt=""><figcaption><h3>Banana com Granola</h3>A partir de R$ 12,00</figcaption></figure>
+    <figure><img src="/img/ninho.jpg" alt=""><figcaption><h3>Ninho Express</h3>500ml por R$ 16,00</figcaption></figure>
+  </section>
   <canvas id="cena"></canvas>
   <main>
-    <h2>Monte do seu jeito</h2>
+    <h2 id="montar">Monte o seu</h2>
     <div id="tamanhos"></div>
     <div id="extras"></div>
     <button id="desfazer">Desfazer camada</button>
     <button id="add" class="forte">Adicionar ao pedido</button>
-    <h2>Copos prontos</h2>
+    <h2 id="pedir">Copos prontos</h2>
     <div id="prontos"></div>
     <h2>Seu pedido</h2>
     <ul id="carrinho"></ul>
